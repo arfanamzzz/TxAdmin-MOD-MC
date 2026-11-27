@@ -1,0 +1,15 @@
+{
+  "key.category.txadmin.main": "txAdmin",
+  "key.txadmin.menu": "Open / Close txAdmin Menu",
+  "key.txadmin.noclip": "Toggle Noclip",
+  "key.txadmin.god": "Toggle God Mode",
+  "key.txadmin.heal": "Heal Myself",
+  "key.txadmin.ids": "Toggle Player IDs",
+  "key.txadmin.nav_up": "Menu: Up",
+  "key.txadmin.nav_down": "Menu: Down",
+  "key.txadmin.nav_left": "Menu: Left (change value)",
+  "key.txadmin.nav_right": "Menu: Right (change value)",
+  "key.txadmin.nav_enter": "Menu: Select",
+  "key.txadmin.nav_back": "Menu: Close",
+  "key.txadmin.nav_tab": "Menu: Next Tab"
+}

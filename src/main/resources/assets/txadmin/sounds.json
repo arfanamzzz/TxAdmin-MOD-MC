@@ -1,0 +1,11 @@
+{
+  "zap_on": { "sounds": ["txadmin:zap_on"] },
+  "zap_off": { "sounds": ["txadmin:zap_off"] },
+  "toast": { "sounds": ["txadmin:toast"] },
+  "announce": { "sounds": ["txadmin:announce"] },
+  "warn": { "sounds": ["txadmin:warn"] },
+  "click": { "sounds": ["txadmin:click"] },
+  "nav": { "sounds": ["txadmin:nav"] },
+  "select": { "sounds": ["txadmin:select"] },
+  "back": { "sounds": ["txadmin:back"] }
+}
